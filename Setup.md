@@ -1,5 +1,15 @@
 ## MarIOnette has been tested on Mac, Windows, and Linux. Before installing MarIOnette, you'll need a few pre-requisites.
 
+### Microcontrollers and Hardware:
+MarIOnette has been tested on official Arduino, Teensy, and ESP32 microcontrollers. Double-check that your chosen microcontroller is capable of the intended use-case (see Compatibility Page). Knock-offs may or may not work, and I cannot guarantee compatibility of a specific board without testing. However, if a microcontroller has a reliable Serial connection to the computer, there is a high likelihood that it will work with MarIOnette.
+
+**<ins>(Ensure you are using a high-quality cable with data lines to connect your computer to the microcontroller!)</ins>** Many communication issues come down to either a damaged or data-less cable.
+
+This wiki will not dive deep into the electrical engineering of all possible setups. As a general rule of thumb:
+- Ensure your grounds are tied together
+- Avoid powering actuators and LEDs directly from the microcontroller. Instead use an external power supply, battery bank, or wall-wart adapter
+- Use online guides for instructions on wiring specific actuators
+
 ### Blender and Arduino Installation (system independent):
 1. [Install Blender 3.0](https://www.blender.org/download/) or above. I highly recommend versions 4.2 and higher
 2. [Install Arduino IDE 2.0](https://www.arduino.cc/en/software) or above
