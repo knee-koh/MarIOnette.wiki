@@ -24,9 +24,12 @@
 
 ### Installation on Windows
 1. Download the Marionette.zip file from the [Blender Plugin folder](https://github.com/knee-koh/MarIOnette/tree/main/Blender%20Script), there are two versions depending on which Blender version you have.
-2. <ins>(IMPORTANT)</ins> Open Blender as Administrator
+2. **<ins>(IMPORTANT)</ins>** Open Blender as Administrator
 3. Go to edit > preferences
 4. Select "Get Extensions" or Add-ons"
 5. Click on the down arrow in the top right of the Preferences window, then "Install from Disk"
 6. A browser should pop up. Navigate to the .zip file you downloaded, select it and press "Install from Disk"
 7. To view MarIOnette, press 'N' to bring up the side bar
+
+IMAGE
+You should see the MarIOnette tab in your side panel in the top-left of the viewport after pressing 'N'
