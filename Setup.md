@@ -1,6 +1,6 @@
-MarIOnette has been tested on Mac, Windows, and Linux. Before installing MarIOnette, you'll need a few pre-requisites.
+## MarIOnette has been tested on Mac, Windows, and Linux. Before installing MarIOnette, you'll need a few pre-requisites.
 
-## Blender and Arduino Installation (system independent):
+### Blender and Arduino Installation (system independent):
 1. [Install Blender 3.0](https://www.blender.org/download/) or above. I highly recommend versions 4.2 and higher
 2. [Install Arduino IDE 2.0](https://www.arduino.cc/en/software) or above
    1. Open Arduino IDE and click on the "Library Manager" tab on the left
@@ -13,7 +13,7 @@ MarIOnette has been tested on Mac, Windows, and Linux. Before installing MarIOne
       - [Teensy](https://www.pjrc.com/teensy/td_download.html)
       - [ESP32](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 
-## Installation on Mac
+### Installation on Mac
 1. Download the Marionette.zip file from the (Blender Plugin folder)(https://github.com/knee-koh/MarIOnette/tree/main/Blender%20Script), there are two versions depending on which Blender version you have.
 2. Open Blender
 3. Go to edit > preferences
