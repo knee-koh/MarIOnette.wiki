@@ -1,9 +1,23 @@
 <img src="https://github.com/knee-koh/MarIOnette/blob/main/Media/Photos/LogoTransparent.png" width=100% />
 
-MarIOnette is a Blender plugin for controlling Arduino-based microcontrollers over Serial
+###[MarIOnette is a Blender plugin for controlling Arduino-based microcontrollers over Serial](https://www.youtube.com/watch?v=sCcKe_KH84M)
 
-[See it in action here](https://www.youtube.com/watch?v=sCcKe_KH84M)
+### Currently MarIOnette supports Arduino, Teensy, and ESP32 microcontrollers and the following actuators:
+* Servo Motors
+* ON/OFF signals
+* PWM signals
+* Bi-directional PWM (to drive an H-Bridge which in turn drives a motor)
+* Stepper motors (DIR and STEP outputs to most common stepper drivers)
+* Dynamixel Motors (via adapter board)
+* LewanSoul Motors (via adapter board)
 
-MarIOnette has been tested on most AVR-Based Arduino-compatible microcontrollers. ARM-Based microcontrollers (Teensy) have also been verified. Other microcontrollers (like ESP32) have not yet been tested.
+### MarIOnette also supports LEDs:
+* Neopixels
+* Dotstars
+* Single-channel LEDs via PWM (additional power circuitry required)
 
+Due to the vast amount of varying microcontrollers, actuators, and LEDs available in the world, I cannot guarantee that every setup will work seamlessly. However, with a little bit of tweaking, you should be able to get up and running by modifying a little bit of Arduino code.
 
+This wiki aims to guide users through the setup and usage of all currently supported features.
+
+Start at Setup Page
