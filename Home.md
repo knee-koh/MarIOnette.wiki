@@ -1,4 +1,4 @@
-<img src="Media/Photos/LogoTransparent.png" width=100% />
+<img src="https://github.com/knee-koh/MarIOnette/blob/main/Media/Photos/LogoTransparent.png" width=100% />
 
 MarIOnette is a Blender plugin for controlling Arduino-based microcontrollers over Serial
 
