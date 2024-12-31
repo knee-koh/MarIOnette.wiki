@@ -14,7 +14,7 @@
       - [ESP32](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 
 ### Installation on Mac
-1. Download the Marionette.zip file from the (Blender Plugin folder)(https://github.com/knee-koh/MarIOnette/tree/main/Blender%20Script), there are two versions depending on which Blender version you have.
+1. Download the Marionette.zip file from the [Blender Plugin folder](https://github.com/knee-koh/MarIOnette/tree/main/Blender%20Script), there are two versions depending on which Blender version you have.
 2. Open Blender
 3. Go to edit > preferences
 4. Select "Get Extensions" or Add-ons"
@@ -23,7 +23,7 @@
 7. Confirm MarIOnette is installed by pressing 'N' to bring up the side bar in the viewport
 
 ### Installation on Windows
-1. Download the Marionette.zip file from the (Blender Plugin folder)(https://github.com/knee-koh/MarIOnette/tree/main/Blender%20Script), there are two versions depending on which Blender version you have.
+1. Download the Marionette.zip file from the [Blender Plugin folder](https://github.com/knee-koh/MarIOnette/tree/main/Blender%20Script), there are two versions depending on which Blender version you have.
 2. <ins>(IMPORTANT)</ins> Open Blender as Administrator
 3. Go to edit > preferences
 4. Select "Get Extensions" or Add-ons"
