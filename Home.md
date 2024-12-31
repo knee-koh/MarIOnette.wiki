@@ -1,6 +1,6 @@
 <img src="https://github.com/knee-koh/MarIOnette/blob/main/Media/Photos/LogoTransparent.png" width=100% />
 
-###[MarIOnette is a Blender plugin for controlling Arduino-based microcontrollers over Serial](https://www.youtube.com/watch?v=sCcKe_KH84M)
+### [MarIOnette is a Blender plugin for controlling Arduino-based microcontrollers over Serial](https://www.youtube.com/watch?v=sCcKe_KH84M)
 
 ### Currently MarIOnette supports Arduino, Teensy, and ESP32 microcontrollers and the following actuators:
 * Servo Motors
