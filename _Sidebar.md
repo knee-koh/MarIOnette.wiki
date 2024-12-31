@@ -1,6 +1,6 @@
-- [Home]()
+- [Home](https://github.com/knee-koh/MarIOnette/wiki)
 - [Installation](https://github.com/knee-koh/MarIOnette/wiki/Installation)
-- [MarIOnette Side Panel](https://github.com/knee-koh/MarIOnette/wiki/Installation)
+- [MarIOnette Side Panel](https://github.com/knee-koh/MarIOnette/wiki/MarIOnette-Side-Panel)
 - [Servo Setup]()
 - [ON/OFF Setup]()
 - [PWM Setup]()
