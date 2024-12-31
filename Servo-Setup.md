@@ -1,0 +1,1 @@
+This page will guide you through the setup process of a simple Servo motor
