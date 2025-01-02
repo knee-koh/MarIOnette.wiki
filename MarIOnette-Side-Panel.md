@@ -64,6 +64,8 @@ This panel allows you to save your Blender animation to a file or directly to mi
 - Write Cache Header Line: if SD Card is enabled, this writes a line with the animation details at the beginning of the file
 - Cache file: begins going frame-by-frame and outputting the animation file
   - You will see a progress percentage during this process, which you can interrupt at any time by pressing the "Stop" button
+- Use Cache File: this forces MarIOnette to read from a local file on your Hard Drive. This is useful if you have many actuators and LEDs, because MarIOnette will not have to evaluate the IK and LED values for each frame. Instead, it will read from a file, thus improving viewport performance
+  - Select Cache File: lets you choose the local file to read from
 
 ## Sync Panel
 The Sync Panel generates Arduino code based on the configuration of the Serial, Actuator, and LED sub-panels. 
