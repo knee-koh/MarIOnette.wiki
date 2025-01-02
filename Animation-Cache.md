@@ -1,0 +1,1 @@
+This page describes storage and playback of animations locally on the microcontroller from either internal storage or an external SD card.
