@@ -1,9 +1,10 @@
 Here are all the sub-panels inside MarIOnette and an overview of all the settings
+IMAGE OF SIDE PANEL
 
 ## Serial Setup
 The Serial Setup sub-panel contains everything you need to connect Blender to your microcontroller. To access all the settings, tick the "Enable Serial" box.
 
-Image of Enable Serial and Disable Serial.
+IMAGES OF ENABLE AND DISABLE SERIAL
 
 Once enabled, you gain access to a few settings and buttons:
 - Serial Port: select the microcontroller that's connected to your computer. This will have a different name depending on your OS
@@ -23,8 +24,16 @@ The Actuator Setup Panel holds all the information for your actuators
 - Select Bone: the name of the bone that will rotate
 - Select Angle: the angle of rotation that MarIOnette will read from
 - Unlock/lock bone axes: after selecting an angle of rotation, you may wish to lock the other angles of rotation for that bone so when you move the bone in 3D space, it will only rotate in one degree of freedom
-- Motor Type: selects the type of actuator for the bone. Depending on the actuator selected, your settings will be different. Please see the dedicated pages for the actuator for more details
-- Enable limts:
+- Motor Type: selects the type of actuator for the bone. Depending on the actuator selected, your settings will be different. Please see the dedicated pages for the actuator for more details:
+  - [Servo](https://github.com/knee-koh/MarIOnette/wiki/Servo-Setup): a motor that can move to a preset position
+  - [PWM](https://github.com/knee-koh/MarIOnette/wiki/PWM-Setup): a varying value that can control a standard brushed DC motor in one direction at varying speeds (with additional driving circuitry)
+  - [ON/OFF](https://github.com/knee-koh/MarIOnette/wiki/ON-OFF-Setup): as described. This is either a high or low signal to drive things like solenoids (with additional driving circuitry)
+  - [Bi-Directional PWM](https://github.com/knee-koh/MarIOnette/wiki/Bi%E2%80%90Directional-PWM-Setup): this relies on an additional motor driver in order to control the direction and speed of a standard brushed DC motor
+  - [Stepper](https://github.com/knee-koh/MarIOnette/wiki/Stepper-Setup): controls Stepper motors (with a driver) through STEP and DIR signals
+  - [Dynamixel](https://github.com/knee-koh/MarIOnette/wiki/Dynamixel-Setup): an indexable smart servo motor with lots of varieties and features. Can be controlled with additional drive circuitry
+  - [LewanSoul Bus Servo](https://github.com/knee-koh/MarIOnette/wiki/LewanSoul-Bus-Servo-Setup): an indexable smart servo motor with lots of features. Can be controlled with additional drive circuitry
+
+- Enable Limits: this acts as a safety net in case the Blender rig sends values that might damage your hardware. It will cap the limits of the actuator inside the Arduino to a specific range, since Blender rigs can be easily manipulated to produce undesired values
 - Show Value: displays the raw angle value of the bone (from Blender), followed by the Output value being sent to the microcontroller
 
 ## RGB LED Setup
@@ -33,10 +42,10 @@ The Actuator Setup Panel holds all the information for your actuators
 - RGB LED List: lets you add, remove, select, and sort actuators
   - Use the + to add a LED and - to remove it. Use the up and down buttons to sort the LEDs in any order you prefer
 - Name: the name of the selected LED or strip
-- Select LED Type: choose the type of LED or strip you are using
-  - [Neopixel](https://github.com/knee-koh/MarIOnette/wiki/Neopixel-Setup) (Indexable LEDs that can be daisy-chained)
-  - [Dotstar](https://github.com/knee-koh/MarIOnette/wiki/Dotstar-Setup) (Indexable LEDs that can be daisy-chained and have much higher refresh rates than Neopixels)
-  - [Single Color](https://github.com/knee-koh/MarIOnette/wiki/Single-Color-Setup) (single LED connected to a pin)
+- Select LED Type: choose the type of LED or strip you are using. Depending on the option selected, your settings will be different. Please see the dedicated pages for each LED type for more details:
+  - [Neopixel](https://github.com/knee-koh/MarIOnette/wiki/Neopixel-Setup): Indexable LEDs that can be daisy-chained
+  - [Dotstar](https://github.com/knee-koh/MarIOnette/wiki/Dotstar-Setup): Indexable LEDs that can be daisy-chained and have much higher refresh rates than Neopixels
+  - [Single Color](https://github.com/knee-koh/MarIOnette/wiki/Single-Color-Setup): single LED connected to a pin
 
 ## Output Values
 This panel displays all the output values being evaluated and sent to the microcontroller for debugging purposes.
