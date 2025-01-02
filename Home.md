@@ -2,6 +2,8 @@
 
 ## [MarIOnette is a Blender plugin for controlling Arduino-based microcontrollers over Serial](https://www.youtube.com/watch?v=sCcKe_KH84M)
 
+MarIOnette greatly reduces the time required to create fluid and life-like animations for robotic and animatronic models. Because it leverages Blender's internal IK solver, users do not need to  set up matrices or perform tedious calculations in order to get joint positions.
+
 ### Currently MarIOnette supports Arduino, Teensy, and ESP32 microcontrollers and the following actuators:
 * Servo Motors
 * ON/OFF signals
