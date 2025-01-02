@@ -18,6 +18,6 @@
 
 Due to the vast amount of varying microcontrollers, actuators, and LEDs available in the world, I cannot guarantee that every setup will work seamlessly. However, with a little bit of tweaking, you should be able to get up and running by modifying a little bit of Arduino code.
 
-This wiki aims to guide users through the setup and usage of all currently supported features.
+This wiki aims to guide users through the setup and usage of all currently supported features. It is meant to be a comprehensive guide of Blender (rigging, animation, or geometry nodes), as there are hundreds of great tutorials that cover these topics far better than I ever could.
 
-Start at Setup Page
+Start at [Installation Page](https://github.com/knee-koh/MarIOnette/wiki/Installation) or navigate to a page with a specific actuator.
