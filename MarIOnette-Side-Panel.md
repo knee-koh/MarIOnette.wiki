@@ -29,10 +29,32 @@ The Actuator Setup Panel holds all the information for your actuators
 
 ## RGB LED Setup
 The RGB LED Setup sub-panel holds all the information for LEDs
+The Actuator Setup Panel holds all the information for your actuators
+- RGB LED List: lets you add, remove, select, and sort actuators
+  - Use the + to add a LED and - to remove it. Use the up and down buttons to sort the LEDs in any order you prefer
+- Name: the name of the selected LED or strip
+- Select LED Type: choose the type of LED or strip you are using
+  - [Neopixel](https://github.com/knee-koh/MarIOnette/wiki/Neopixel-Setup) (Indexable LEDs that can be daisy-chained)
+  - [Dotstar](https://github.com/knee-koh/MarIOnette/wiki/Dotstar-Setup) (Indexable LEDs that can be daisy-chained and have much higher refresh rates than Neopixels)
+  - [Single Color](https://github.com/knee-koh/MarIOnette/wiki/Single-Color-Setup) (single LED connected to a pin)
 
 ## Output Values
+This panel displays all the output values being evaluated and sent to the microcontroller for debugging purposes.
 
 ## Cache Panel
+This panel allows you to save your Blender animation to a file or directly to microcontroller memory so it can be played back without the need to connect to a computer. See the Cache Setup Page for more details and information
+
+- File Name: the name of the animation to save. For SD card animations, limit the file length to under 7 characters (no spaces allowed).
+- File Location: select the location to store the file (if SD card animation is selected)
+- Start Frame: the first frame of the animation
+- End Frame: the final frame of the animation
+- Enable SD Card: this saves a file locally on your computer, which you can then transfer to an SD card to be connected to your microcontroller. If this is not enabled, MarIOnette will output the animation to the animations.h file when the "Cache File" button is pressed. If enabled, you will see the following options:
+  - Use Internal SD Card: for microcontrollers with an internal SD card slot (Teensy 3.5, 3.6, and 4.1). If not enabled, MarIOnette will use SPI to connect to an external SD card reader module, and you must select a CS pin:
+    - CS Pin: the CS pin for connecting to an external SD card module
+- File size: shows an estimated file size, in bytes
+- Write Cache Header Line: if SD Card is enabled, this writes a line with the animation details at the beginning of the file
+- Cache file: begins going frame-by-frame and outputting the animation file
+  - You will see a progress percentage during this process, which you can interrupt at any time by pressing the "Stop" button
 
 ## Sync Panel
 The Sync Panel generates Arduino code based on the configuration of the Serial, Actuator, and LED sub-panels. 
