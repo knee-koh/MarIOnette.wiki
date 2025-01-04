@@ -38,7 +38,6 @@ The Actuator Setup Panel holds all the information for your actuators:
 
 ## RGB LED Setup
 The RGB LED Setup sub-panel holds all the information for LEDs:
-The Actuator Setup Panel holds all the information for your actuators
 - RGB LED List: lets you add, remove, select, and sort actuators
    - Use the + to add a LED and - to remove it. Use the up and down buttons to sort the LEDs in any order you prefer
 - Name: the name of the selected LED or strip
