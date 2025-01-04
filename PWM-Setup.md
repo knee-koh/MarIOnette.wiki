@@ -10,7 +10,7 @@ This page will guide you through the setup process of a PWM signal to drive a mo
 - Max motor value from 0: the upper bound value to be sent to the microcontroller. Because we are sending an unsigned 16-bit integer, the highest possible value is 65535. Practically, an Arduino can only write signals up to 255, and Teensy can do up to 4096.
 
 ## Typical PWM Setup
-1. Connect your PWM device to the microcontroller ([here is an example using a MOSFET and a DC brushed motor](https://projecthub.arduino.cc/ejshea/connecting-an-n-channel-mosfet-6a7325)), making sure not to power it from the board (connect grounds, but connect the power of the servo to a battery or external power supply)
+1. Connect your PWM device to the microcontroller ([here is an example using a MOSFET and a DC brushed motor](https://projecthub.arduino.cc/ejshea/connecting-an-n-channel-mosfet-6a7325)).
 2. Select the PWM pin inside MarIOnette
 3. Generate the code inside the Sync panel:
    - Name the Arduino file and selecting a location on your computer
