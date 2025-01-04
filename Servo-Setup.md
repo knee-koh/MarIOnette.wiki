@@ -13,10 +13,10 @@ This page will guide you through the setup process of a simple Servo motor
 1. Connect your servo to the microcontroller, making sure not to power it from the board (connect grounds, but connect the power of the servo to a battery or external power supply)
 2. Select the Servo pin inside MarIOnette
 3. Generate the code inside the Sync panel:
-  1. Name the Arduino file and selecting a location on your computer
-  2. Press "Sync"
-  3. Open the .ino file that was generated with Arduino IDE
-  4. Upload the code to your microcontroller
+   > Name the Arduino file and selecting a location on your computer
+   > Press "Sync"
+   > Open the .ino file that was generated with Arduino IDE
+   > Upload the code to your microcontroller
 4. Inside Blender, Enable Serial in the Serial panel
 5. Use the dropdown in the Serial panel to select your serial port
 6. Before pressing "Connect", ensure the servo will not move and cause damage!
