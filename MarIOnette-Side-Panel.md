@@ -17,7 +17,7 @@ picture of serial port dropdown
 ## Actuator Setup
 The Actuator Setup Panel holds all the information for your actuators:
 - Actuator List: lets you add, remove, select, and sort actuators
-    - Use the + to add an actuator and - to remove it. Use the up and down buttons to sort the actuators in any order you prefer
+   - Use the + to add an actuator and - to remove it. Use the up and down buttons to sort the actuators in any order you prefer
 - Name: the name of the selected actuator
 - Armature: the armature rig that MarIOnette will read angle positions from
 - Toggle bone axes: displays or hides the x, y, and z axes for all the bones inside the selected armature. This is helpful in determining the axis of rotation chosen below
