@@ -37,7 +37,7 @@ The Actuator Setup Panel holds all the information for your actuators:
 - Show Value: displays the raw angle value of the bone (from Blender), followed by the Output value being sent to the microcontroller
 
 ## RGB LED Setup
-The RGB LED Setup sub-panel holds all the information for LEDs
+The RGB LED Setup sub-panel holds all the information for LEDs:
 The Actuator Setup Panel holds all the information for your actuators
 - RGB LED List: lets you add, remove, select, and sort actuators
    - Use the + to add a LED and - to remove it. Use the up and down buttons to sort the LEDs in any order you prefer
@@ -51,8 +51,7 @@ The Actuator Setup Panel holds all the information for your actuators
 This panel displays all the output values being evaluated and sent to the microcontroller for debugging purposes.
 
 ## Cache Panel
-This panel allows you to save your Blender animation to a file or directly to microcontroller memory so it can be played back without the need to connect to a computer. See the Cache Setup Page for more details and information
-
+This panel allows you to save your Blender animation to a file or directly to microcontroller memory so it can be played back without the need to connect to a computer:
 - File Name: the name of the animation to save. For SD card animations, limit the file length to under 7 characters (no spaces allowed).
 - File Location: select the location to store the file (if SD card animation is selected)
 - Start Frame: the first frame of the animation
