@@ -41,5 +41,5 @@ This wiki will not dive deep into the electrical engineering of all possible set
 6. A browser should pop up. Navigate to the .zip file you downloaded, select it and press "Install from Disk"
 7. To view MarIOnette, press 'N' to bring up the side bar
 
-IMAGE
-You should see the MarIOnette tab in your side panel in the top-left of the viewport after pressing 'N'
+You should see the [MarIOnette Side Panel](https://github.com/knee-koh/MarIOnette/wiki/MarIOnette-Side-Panel) in your side panel in the top-left of the viewport after pressing 'N'
+<img src="https://github.com/knee-koh/MarIOnette/blob/main/Media/Photos/MarIOnetteSidePanel.png" width=50% />
