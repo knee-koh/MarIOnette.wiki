@@ -1,6 +1,6 @@
 This page will guide you through the setup process of a simple Servo motor
 
-<img src="https://github.com/knee-koh/MarIOnette/blob/main/Media/Photos/ServoSetupPanel.png" width=100% />
+<img src="https://github.com/knee-koh/MarIOnette/blob/main/Media/Photos/ServoSetupPanel.png" width=50% />
 
 ## Description of Settings
 Servo Pin: the physical pin the servo motor is connected to
