@@ -21,3 +21,5 @@ This page will guide you through the setup process of a PWM signal to drive a mo
 5. Use the dropdown in the Serial panel to select your serial port
 6. Before pressing "Connect", ensure the motor will not move and cause damage!
 7. Once connected, adjust the values for the servo until the rotation of the bone matches the speed at which you want the motor to move
+
+See the Feature [Showcase Demo](https://github.com/knee-koh/MarIOnette/tree/main/Examples/Feature%20Showcase%20Demo/Blender%20Files) to see how an LED is driven with PWM as a rigging and setup template.
