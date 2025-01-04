@@ -15,7 +15,7 @@ picture of serial port dropdown
 - Send one packet: connects to the microcontroller, sends data for the current frame in the viewport, and then disconnects
 
 ## Actuator Setup
-The Actuator Setup Panel holds all the information for your actuators
+The Actuator Setup Panel holds all the information for your actuators:
 - Actuator List: lets you add, remove, select, and sort actuators
    - Use the + to add an actuator and - to remove it. Use the up and down buttons to sort the actuators in any order you prefer
 - Name: the name of the selected actuator
