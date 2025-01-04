@@ -11,7 +11,7 @@ This page will guide you through the setup process of a PWM signal to drive a mo
 
 ## Typical PWM Setup
 1. Connect your PWM device to the microcontroller ([here is an example using a MOSFET and a DC brushed motor](https://projecthub.arduino.cc/ejshea/connecting-an-n-channel-mosfet-6a7325)), making sure not to power it from the board (connect grounds, but connect the power of the servo to a battery or external power supply)
-2. Select the Servo pin inside MarIOnette
+2. Select the PWM pin inside MarIOnette
 3. Generate the code inside the Sync panel:
    - Name the Arduino file and selecting a location on your computer
    - Press "Sync"
