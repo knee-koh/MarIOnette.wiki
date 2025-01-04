@@ -74,9 +74,3 @@ The Sync Panel generates Arduino code based on the configuration of the Serial, 
 - Folder Name (text box): type the name of the project, using underscores instead of spaces
 - Location: click the folder icon to select a location to save the code to
 - Generate button: click this to generate the code
-
-Here is a brief overview of how MarIOnette generates code:
-- If there is no project folder in the selected location, it will generate a new folder. If the folder already exists, it skips this step
-- MarIOnette will download a template .ino file from the github and paste its contents into a new .ino file with the specified Folder Name
-- MarIOnette will dynamically generate a config.h file with all the libraries, actuators, and LEDs being automatically filled based on the selected microcontroller and actuator/led setup
-- Finally, MarIOnette will create an animations.h file (if it doesn't already exist) so locally stored animations can be supported
